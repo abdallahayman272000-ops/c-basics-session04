@@ -1,0 +1,16 @@
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\bin\Debug\net10.0\ConsoleAppaSSIGMENT3.exe
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\bin\Debug\net10.0\ConsoleAppaSSIGMENT3.deps.json
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\bin\Debug\net10.0\ConsoleAppaSSIGMENT3.runtimeconfig.json
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\bin\Debug\net10.0\ConsoleAppaSSIGMENT3.runtimeconfig.dev.json
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\bin\Debug\net10.0\ConsoleAppaSSIGMENT3.dll
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\bin\Debug\net10.0\ConsoleAppaSSIGMENT3.pdb
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ConsoleAppaSSIGMENT3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ConsoleAppaSSIGMENT3.AssemblyInfoInputs.cache
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ConsoleAppaSSIGMENT3.AssemblyInfo.cs
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ConsoleAppaSSIGMENT3.csproj.CoreCompileInputs.cache
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ConsoleAppaSSIGMENT3.dll
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\refint\ConsoleAppaSSIGMENT3.dll
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ConsoleAppaSSIGMENT3.pdb
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ConsoleAppaSSIGMENT3.genruntimeconfig.cache
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ref\ConsoleAppaSSIGMENT3.dll
+D:\Games\C# rout\ConsoleAppaSSIGMENT3\ConsoleAppaSSIGMENT3\obj\Debug\net10.0\ConsoleA.9DD47AE3.Up2Date
